@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="theme_btn" onclick="toggleTheme()">☀️ Light mode</button>
+
+    <div id="container">
+
+        <header id="head_box">
+
+            <h1 id="head">My To-Do List</h1>
+            <p id="description">Add your tasks and click on them to mark as completed.</p>
+
+        </header>
+
+        <div id="task_input_box">
+
+            <form onsubmit="handleSubmit(event)">
+
+                <input type="text" id="task_input">
+                <input type="submit" value="Add task" id="add_btn">
+
+            </form>
+
+            <!-- <br> -->
+
+            <span id="error_span"></span>
+
+        </div>
+
+        <div id="filter"></div>
+
+        <div id="tasks_box">
+
+            <ul class="task"></ul>
+
+        </div>
+
+        <footer id="foot_box">
+
+            <p id="foot_para">Created by <b>'Rafia Marwan'</b></p>
+            
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
